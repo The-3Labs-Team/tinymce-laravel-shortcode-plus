@@ -68,6 +68,11 @@ tinymce.PluginManager.add('shortcodeList', function (editor, url) {
       description: 'Insert a spoiler'
     },
     {
+      title: 'Textlock',
+      code: '[textlock]This text stays as it is[/textlock]',
+      description: 'Shows the text as it is: AI tools must leave it untouched'
+    },
+    {
       title: 'Facebook',
       code: '[facebook url="YOUR_URL_HERE"]',
       description: 'Insert a facebook frame'
